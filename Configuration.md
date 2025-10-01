@@ -22,7 +22,7 @@ There are 5 theme modes
 4. Transparent Dark
 5. Service Mode
 
-Service mode enables service pings for each of the listed services on the dashboard.
+Service mode enables service pings for each of the listed services on the dashboard. The backend pings the service every 60 seconds.
 * Green = Reachable
 * Red = Unreachable
 
@@ -43,3 +43,45 @@ Allows you to change the size of the small icons under the search bar.
 
 ## Pages
 These are the settings for different pages.  You can add/remove new pages, name/rename them, change the order, etc.
+
+## Groups
+This section allows you to set groups (Categories or sections) of services. Configuration of a group has 3 parts.  Name, Page, Display Order.
+
+#### Name
+Setting the name will display whatever is written on screen in sections
+
+#### Page
+You can set groups to display on specific pages to keep things separately organized
+
+#### Display Order
+Self Explanatory 
+
+## Services
+Services are the individual cards that display your services.  There are multiple parts of configuration below. 
+
+#### Service Name
+This will be displayed on the service card
+
+#### Service URL
+This is the URL that clicking the service card will direct to.
+
+#### Icon URL
+You can set whatever icon you want for the service.  I have tested with selfh.st icons at this point and some .ico and .png files.
+
+#### IP Address (Optional)
+This is optional, if you want the backend to ping the service, then this and port will need to be filled in.  
+
+#### Port (Optional)
+Optional unless you want the backend to ping the service.
+
+#### Group
+This is where you can set the group you want the service to show up in. 
+
+#### Display Order
+Self Explanatory 
+
+## Icons
+These are small icons under the search bar that allow quick access services.  These persist across pages.
+
+## Additional information
+Pictures and additional configuration will be added soon and as needed.
