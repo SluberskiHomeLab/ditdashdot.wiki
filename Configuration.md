@@ -85,3 +85,17 @@ These are small icons under the search bar that allow quick access services.  Th
 
 ## Additional information
 Pictures and additional configuration will be added soon and as needed.
+
+## Widgets
+More Extensive Widget configuration can be found on the dedicated Wiki page for Widgets
+
+### Adding Widgets
+
+1. Go to `/config` in your dashboard
+2. Click the "Widgets" tab
+3. Click "Add Widget"
+4. Select widget type
+5. Choose the page where the widget will appear
+6. Configure widget settings (JSON format)
+7. Set display order
+8. Save the widget
