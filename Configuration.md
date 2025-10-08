@@ -69,3 +69,7 @@ For advanced widget setup, refer to the dedicated Wiki page.
 6. Configure widget settings (JSON format).
 7. Set display order.
 8. Save the widget.
+
+## Alerts
+
+You can setup Alerts for your services, refer to the dedicated wiki page
